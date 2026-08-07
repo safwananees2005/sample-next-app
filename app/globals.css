@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0a0a0a;
+}
+
+.main {
+  text-align: center;
+  padding: 50px;
+  
+}
+
+.card {
+  width: 300px;
+  margin: auto;
+  background: #aaa2a25d;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.collage{
+    color: rgb(245, 247, 249);
+}
